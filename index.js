@@ -6,23 +6,28 @@ app.use(express.json());
 // DATA JADWAL (contoh)
 const jadwal = {
   senin : [
-    { jam: "07:00", mapel: "Matematika" },
+    { jam: "07:00", mapel: "bahasa bali" },
     { jam: "09:00", mapel: "Bahasa Indonesia" }
   ],
+
   selasa: [
-    { jam: "07:00", mapel: "IPA" },
-    { jam: "09:00", mapel: "IPS" }
+    { jam: "07:00", mapel: "pjok" },
+    { jam: "09:00", mapel: "DDA",  }
   ],
+  
   rabu: [
-    { jam: "07:00", mapel: "Bahasa Inggris" }
+    { jam: "07:00", mapel: "Bahasa ppkn: [
+    { jam: "07:00", mapel: "Matematika" },
+    { jam: "09:00", mapel: "Bahasa Indonesia" }
+  ]," }
   ],
   kamis: [
-    { jam: "07:00", mapel: "Matematika" },
-    { jam: "09:00", mapel: "Bahasa Indonesia" }
+    { jam: "07:00", mapel: "kka" },
+    { jam: "09:00", mapel: "Agama  hindu" }
   ],
   jumat: [
-    { jam: "07:00", mapel: "Matematika" },
-    { jam: "09:00", mapel: "Bahasa Indonesia" }
+    { jam: "07:00", mapel: "KKA" },
+    { jam: "09:00", mapel: "Bahasa inggris" }
   ]
 };
 
